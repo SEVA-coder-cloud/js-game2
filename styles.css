@@ -1,24 +1,30 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  display: flex;
-  justify-content: center;
-  align-items: center; 
-  height: 100vh; 
-  background-image: url(./depositphotos_8755697-stock-photo-underwater.webp);
-  background-repeat: no-repeat; 
-  background-size: cover; 
-  background-position: center; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(./depositphotos_8755697-stock-photo-underwater.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 
-.schark {
+
+
+#scharktoo {
     width: 200px;
     height: 200px;
     background-image: url(./1691338468_grizly-club-p-kartinki-akula-bez-fona-27.png);
     background-size: contain;
     background-repeat: no-repeat;
+    cursor: pointer;
+    transition: opacity 1s;
+    text-align: center;
+    line-height: 100px;
 }
